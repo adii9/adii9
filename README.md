@@ -1,6 +1,6 @@
 # Aditya Mathur
 
-Senior Gen AI Developer & Full Stack Engineer at BMW Techworks India (Pune). I design and ship agentic AI systems: multi-agent workflows, MCP servers and LLM applications that run in production.
+AI Solution Architect & Full Stack Engineer at BMW Techworks India (Pune). I design and ship agentic AI systems: multi-agent workflows, MCP servers and LLM applications that run in production.
 
 **Focus:** agentic AI · multi-agent orchestration (CrewAI, LangGraph) · MCP servers · LLM apps (LangChain) · full-stack (Python, TypeScript, React, Next.js) · AWS Certified Machine Learning Engineer – Associate
 
